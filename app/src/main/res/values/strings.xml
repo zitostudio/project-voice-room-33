@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">voice room 33</string>
+    <string name="default_web_client_id">758533245730-ehdjpe3lcn83ou2lloumvkjft7vft33p.apps.googleusercontent.com</string>
+    <string name="agora_app_id">6bccba96143c41f18d48cdff99ec5699</string>
+    <string name="room_service_channel_name">Voice Room Background</string>
+    <string name="room_service_channel_description">Menjaga sesi voice room tetap aktif saat aplikasi di latar belakang.</string>
+    <string name="room_service_notification_title">Voice Room aktif di latar belakang</string>
+    <string name="room_service_notification_text">Kembali ke aplikasi untuk melanjutkan kontrol room.</string>
+    <string name="room_service_notification_text_with_room">Sedang di room: %1$s</string>
+</resources>
